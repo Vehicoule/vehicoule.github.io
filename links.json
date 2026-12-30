@@ -1,0 +1,221 @@
+{
+  "names": {
+    "u": "universe: m music, v video, b books",
+    "k": "kind: t track, a album, l playlist, f film, s series, n season, e episode, b book, c chapter, p person",
+    "s": "section: a anime, c comic, m manga",
+    "t": "title, of an item or of a list",
+    "c": "creators, their names only",
+    "l": "length in milliseconds",
+    "y": "year",
+    "i": "public codes: isrc, upc, isbn, imdb, tmdb, musicbrainz",
+    "p": "title of the parent: the album of a track, the series of an episode",
+    "n": "number: track, episode, volume or chapter",
+    "g": "group: disc or season",
+    "x": "count: how many it holds",
+    "e": "entries of a list. Its presence makes a list, its absence one item"
+  },
+  "links": [
+    {
+      "name": "track",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRIeyQWJeWXFin4ZKZnlBQDBZOVrKKVHPMSFdxSi4pSM4sSlWJ1lHKUrAwtLAwMDGoB",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "Harbour Lights", "creators": ["Ana Ferreira"], "durationMs": 188000}
+      ]
+    },
+    {
+      "name": "track with everything",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRI--SXK4QnlqQWAfnJSlbRSo55iQpuqUVFqZlFiUqxOko5SlZGBobGJgY6SpVgpomOUqaSVbVSZnERUINSVJSff5CRmQEQGCrV6igVQA0NyUxJBZqZp2RlqKOUDiRrAQ",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "Low Water", "creators": ["Ana Ferreira"], "durationMs": 201340, "year": 2014, "codes": {"isrc": "ZZNOR2600001"}, "parent": "Low Tide", "number": 1, "group": 1}
+      ]
+    },
+    {
+      "name": "accents",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRI-5TmZh5eUZSqkKJ-eGXJ4ZVA4WQlq2glx7xEBbfUoqLUzKJEpVgdpRwlKyMDQwMDAx2lTCWraqXM4iKgOqWoKD__ICMzoLiBuVJtLQA",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "Lumière d'été", "creators": ["Ana Ferreira"], "durationMs": 201000, "codes": {"isrc": "ZZNOR2600007"}}
+      ]
+    },
+    {
+      "name": "japanese",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRIP92x4XFT18vGyUB-spJVtNKL6Uue7Jqq8GzGUqVYHaUcJStDczMDA4NaAA",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "帰り道", "creators": ["藤井 春"], "durationMs": 176000}
+      ]
+    },
+    {
+      "name": "arabic",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRI32y9sfXGihvLb6xVuNl4s0vhxqIb625sVLix_GbLjS1A4Y03dgJVJitZRSvdbLnZBcSdCkA9G292AJW0KcXqKOUoWRkZmhgYGNQCAA",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "مصباح في آخر الشارع", "creators": ["ليلى مروان"], "durationMs": 214000}
+      ]
+    },
+    {
+      "name": "outside the basic plane",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRIf5jf06UQoxSSmZJaHKOkoKZg45ufn1dspxATo_Bhbss8oLJkJatoJce8RKBkSUaqglNpfmWxUqyOUo6SlaWpgYFBLQA",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "🌊 \"Tides\" & <Moons> \\ 𝄞", "creators": ["Ana & the Buoys"], "durationMs": 95000}
+      ]
+    },
+    {
+      "name": "several creators",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0iVAugRIh5TnKwRllqUWFQMFkpWsopUc8xIV3FKLilIzixKBYv45-WkKPpl5KUD2i-lLnuyaqvBsxlKlWB2lHCUrIxMDUwODWgA",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "Two Rivers", "creators": ["Ana Ferreira", "Olof Lind", "藤井 春"], "durationMs": 240500}
+      ]
+    },
+    {
+      "name": "album",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0olAugRI--SXK4RkpqQCuclKVtFKjnmJCm6pRUWpmUWJSrE6SpVKVkYGhiY6SplKVtVKpQVARUoGcGBorlSro1ShZGVaCwA",
+      "items": [
+        {"universe": "music", "kind": "album", "title": "Low Tide", "creators": ["Ana Ferreira"], "year": 2014, "codes": {"upc": "000000000017"}, "count": 5}
+      ]
+    },
+    {
+      "name": "artist",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSylXSUcoG0gVAugRIO-YlKrilFhWlZhYlKtUCAA",
+      "items": [
+        {"universe": "music", "kind": "person", "title": "Ana Ferreira"}
+      ]
+    },
+    {
+      "name": "film",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSKlPSUcoG0mlAugRIh2SkKvhkpmeUZOSXFqcqeKemFqQWqRcrBOfnAVUkK1lFK_lmFiUqeOTnlCjF6ijlKFmZmRgZAIGOUqWSlaGlpYWOUqaSVbVSZm5KEtDAkhIDCDAE2QARs4QL1dYCAA",
+      "items": [
+        {"universe": "video", "kind": "film", "title": "The Lighthouse Keeper's Son", "creators": ["Mira Holt"], "durationMs": 6420000, "year": 1998, "codes": {"imdb": "tt00000001", "tmdb": "900000001"}}
+      ]
+    },
+    {
+      "name": "series",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSKlPSUcoG0sVAugRIu2RWKORm5pWWpBYrpKgnFhUdXlUClKpUsjIyMDLUUapQsjKsBQA",
+      "items": [
+        {"universe": "video", "kind": "series", "title": "Dix minutes d'arrêt", "year": 2021, "count": 1}
+      ]
+    },
+    {
+      "name": "anime",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSKlPSUcoG0sVAuhhIJwLpEiD9cvaKx43rnjeuf9q_AShUqWRlZGBoqaNUoWRlaFQLAA",
+      "items": [
+        {"universe": "video", "kind": "series", "title": "雨の灯台", "section": "anime", "year": 2019, "count": 12}
+      ]
+    },
+    {
+      "name": "season",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSKlPSUcoG0nlAugRIBydmFufnKRgBuQVArktmhUJuZl5pSWqxQop6YlHR4VUlQKk8JSsjHaUKJSuLWgA",
+      "items": [
+        {"universe": "video", "kind": "season", "title": "Saison 2", "parent": "Dix minutes d'arrêt", "number": 2, "count": 8}
+      ]
+    },
+    {
+      "name": "episode",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSKlPSUcoG0qlAugRI-6QqFJYmZiqUZaaAhHKUrAxNDUBAR6kAKO2SWaGQm5lXWpJarJCinlhUdHhVCVBZnpKVsY5SupKVUS0A",
+      "items": [
+        {"universe": "video", "kind": "episode", "title": "Le quai vide", "durationMs": 1500000, "parent": "Dix minutes d'arrêt", "number": 3, "group": 2}
+      ]
+    },
+    {
+      "name": "book",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSSlLSUcqG0iVA2i-_JLVYIa0oP1chUSE4NzEnJ7VIITg1ESidrGQVreSfk5-m4JOZl6IUq6NUqWRlZGBgqaOUqWRVrZRZnJQHNMHS3MIABoyUamsB",
+      "items": [
+        {"universe": "books", "kind": "book", "title": "Notes from a Smaller Sea", "creators": ["Olof Lind"], "year": 2009, "codes": {"isbn": "9780000000002"}}
+      ]
+    },
+    {
+      "name": "manga",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSSlLSUcqG0sVAOhdIlwDpl7NXPG5c93T25mezd7xcsgIomqxkFa30YvqSJ7umKjybsVQpVkepQsnK0KgWAA",
+      "items": [
+        {"universe": "books", "kind": "book", "title": "雨の図書館", "section": "manga", "creators": ["藤井 春"], "count": 12}
+      ]
+    },
+    {
+      "name": "comic",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSSlLSUcqG0sVAOhlIlwBp58SCksTMPAWXosy0kvL8_BSgeLKSVbSSb2ZRooJHfk6JUqyOUp6SlUktAA",
+      "items": [
+        {"universe": "books", "kind": "book", "title": "Captain Driftwood", "section": "comic", "creators": ["Mira Holt"], "number": 4}
+      ]
+    },
+    {
+      "name": "chapter",
+      "link": "https://vehicoule.github.io/#1q1YqVbJSSlLSUcoG0slAuhhI5wLpEiAdkpGq4JZZVFyiEJyRmpMGFC0Air6cveJx47qnszc_m73j5ZIVQNE8JStDHaV0IFkLAA",
+      "items": [
+        {"universe": "books", "kind": "chapter", "title": "The First Shelf", "section": "manga", "parent": "雨の図書館", "number": 1, "group": 1}
+      ]
+    },
+    {
+      "name": "playlist",
+      "title": "Evenings by the water",
+      "link": "https://vehicoule.github.io/#1q1YqUbJSci1LzcvMSy9WSKpUKMlIVShPLEktUtJRSlWyiq5WKgWqyAXysoF0CZAG6fBILErKLy1S8MlMzygpBgomA5UqOeYlKrilFhWlZhYlKsXqKOUoWRlaWBgYGNTqYDfm6Y4Nj5u6XjZOhpnwYvqSJ7umKjybsRSm39wMj36f0tzMwyuKUhVS1A-vLDm8Eo9DjAwMQQbF1gIA",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "Harbour Lights", "creators": ["Ana Ferreira"], "durationMs": 188000},
+        {"universe": "music", "kind": "track", "title": "帰り道", "creators": ["藤井 春"], "durationMs": 176000},
+        {"universe": "music", "kind": "track", "title": "Lumière d'été", "creators": ["Ana Ferreira"], "durationMs": 201000}
+      ]
+    },
+    {
+      "name": "playlist of fifty",
+      "title": "Fifty small songs",
+      "link": "https://vehicoule.github.io/#1jdLLTsJAGIbhW2lmzUJUemCHB3SBMdGFC8NioINWS5sMQ4wh3LujJiRDy7w_mwbofPDAu1NOjdW0WrnvZLPWdZ1s2uZtowbKqPHrTm39u2v_7NNfnb_-3j1ZL4xNnlpd-heW_jY1aXQyNdaaymo1H6hajYejM__YD_onriq7fA8mHut2lcyqpjycH0bOX5tSh1_hwX90ct_W7nD-PHbef5DEcBHbaBe6doC4jAzcWP-zA2IUO79tDBPSyMJt55_sCrLI-ale1AYEeez8R2tLJhSRif8YX_w3br9OIlJuMVzoMFKuMVzog6SCJEkiKJIo3KSAgmEShLskB5cpcHCeBOE677QtTXMSknGd4UIfJONAw5EOJBPUSRJBnQIKB0oUrJMgXKfAwYGSg-skCNf57LSr2qgk50KPVjqUnPs8muhYckGgEowgUtRwoqjBRiUW7hQpXClSOFOJhVOdGeeMPUkpONNwoSMpuNJwoQ9SCDoliaBRonCiAgpGShAOlBzcp8DBhRLkr875_gc",
+      "items": [
+        {"universe": "music", "kind": "track", "title": "Amber Road", "creators": ["Ana Ferreira"], "durationMs": 150000},
+        {"universe": "music", "kind": "track", "title": "Birch Road", "creators": ["Olof Lind"], "durationMs": 151000},
+        {"universe": "music", "kind": "track", "title": "Cedar Road", "creators": ["Mira Holt"], "durationMs": 152000},
+        {"universe": "music", "kind": "track", "title": "Cinder Road", "creators": ["Ana Ferreira"], "durationMs": 153000},
+        {"universe": "music", "kind": "track", "title": "Cobalt Road", "creators": ["Olof Lind"], "durationMs": 154000},
+        {"universe": "music", "kind": "track", "title": "Drift Road", "creators": ["Mira Holt"], "durationMs": 155000},
+        {"universe": "music", "kind": "track", "title": "Dune Road", "creators": ["Ana Ferreira"], "durationMs": 156000},
+        {"universe": "music", "kind": "track", "title": "Ember Road", "creators": ["Olof Lind"], "durationMs": 157000},
+        {"universe": "music", "kind": "track", "title": "Fable Road", "creators": ["Mira Holt"], "durationMs": 158000},
+        {"universe": "music", "kind": "track", "title": "Fjord Road", "creators": ["Ana Ferreira"], "durationMs": 159000},
+        {"universe": "music", "kind": "track", "title": "Amber Window", "creators": ["Olof Lind"], "durationMs": 160000},
+        {"universe": "music", "kind": "track", "title": "Birch Window", "creators": ["Mira Holt"], "durationMs": 161000},
+        {"universe": "music", "kind": "track", "title": "Cedar Window", "creators": ["Ana Ferreira"], "durationMs": 162000},
+        {"universe": "music", "kind": "track", "title": "Cinder Window", "creators": ["Olof Lind"], "durationMs": 163000},
+        {"universe": "music", "kind": "track", "title": "Cobalt Window", "creators": ["Mira Holt"], "durationMs": 164000},
+        {"universe": "music", "kind": "track", "title": "Drift Window", "creators": ["Ana Ferreira"], "durationMs": 165000},
+        {"universe": "music", "kind": "track", "title": "Dune Window", "creators": ["Olof Lind"], "durationMs": 166000},
+        {"universe": "music", "kind": "track", "title": "Ember Window", "creators": ["Mira Holt"], "durationMs": 167000},
+        {"universe": "music", "kind": "track", "title": "Fable Window", "creators": ["Ana Ferreira"], "durationMs": 168000},
+        {"universe": "music", "kind": "track", "title": "Fjord Window", "creators": ["Olof Lind"], "durationMs": 169000},
+        {"universe": "music", "kind": "track", "title": "Amber Garden", "creators": ["Mira Holt"], "durationMs": 170000},
+        {"universe": "music", "kind": "track", "title": "Birch Garden", "creators": ["Ana Ferreira"], "durationMs": 171000},
+        {"universe": "music", "kind": "track", "title": "Cedar Garden", "creators": ["Olof Lind"], "durationMs": 172000},
+        {"universe": "music", "kind": "track", "title": "Cinder Garden", "creators": ["Mira Holt"], "durationMs": 173000},
+        {"universe": "music", "kind": "track", "title": "Cobalt Garden", "creators": ["Ana Ferreira"], "durationMs": 174000},
+        {"universe": "music", "kind": "track", "title": "Drift Garden", "creators": ["Olof Lind"], "durationMs": 175000},
+        {"universe": "music", "kind": "track", "title": "Dune Garden", "creators": ["Mira Holt"], "durationMs": 176000},
+        {"universe": "music", "kind": "track", "title": "Ember Garden", "creators": ["Ana Ferreira"], "durationMs": 177000},
+        {"universe": "music", "kind": "track", "title": "Fable Garden", "creators": ["Olof Lind"], "durationMs": 178000},
+        {"universe": "music", "kind": "track", "title": "Fjord Garden", "creators": ["Mira Holt"], "durationMs": 179000},
+        {"universe": "music", "kind": "track", "title": "Amber Station", "creators": ["Ana Ferreira"], "durationMs": 180000},
+        {"universe": "music", "kind": "track", "title": "Birch Station", "creators": ["Olof Lind"], "durationMs": 181000},
+        {"universe": "music", "kind": "track", "title": "Cedar Station", "creators": ["Mira Holt"], "durationMs": 182000},
+        {"universe": "music", "kind": "track", "title": "Cinder Station", "creators": ["Ana Ferreira"], "durationMs": 183000},
+        {"universe": "music", "kind": "track", "title": "Cobalt Station", "creators": ["Olof Lind"], "durationMs": 184000},
+        {"universe": "music", "kind": "track", "title": "Drift Station", "creators": ["Mira Holt"], "durationMs": 185000},
+        {"universe": "music", "kind": "track", "title": "Dune Station", "creators": ["Ana Ferreira"], "durationMs": 186000},
+        {"universe": "music", "kind": "track", "title": "Ember Station", "creators": ["Olof Lind"], "durationMs": 187000},
+        {"universe": "music", "kind": "track", "title": "Fable Station", "creators": ["Mira Holt"], "durationMs": 188000},
+        {"universe": "music", "kind": "track", "title": "Fjord Station", "creators": ["Ana Ferreira"], "durationMs": 189000},
+        {"universe": "music", "kind": "track", "title": "Amber Letter", "creators": ["Olof Lind"], "durationMs": 190000},
+        {"universe": "music", "kind": "track", "title": "Birch Letter", "creators": ["Mira Holt"], "durationMs": 191000},
+        {"universe": "music", "kind": "track", "title": "Cedar Letter", "creators": ["Ana Ferreira"], "durationMs": 192000},
+        {"universe": "music", "kind": "track", "title": "Cinder Letter", "creators": ["Olof Lind"], "durationMs": 193000},
+        {"universe": "music", "kind": "track", "title": "Cobalt Letter", "creators": ["Mira Holt"], "durationMs": 194000},
+        {"universe": "music", "kind": "track", "title": "Drift Letter", "creators": ["Ana Ferreira"], "durationMs": 195000},
+        {"universe": "music", "kind": "track", "title": "Dune Letter", "creators": ["Olof Lind"], "durationMs": 196000},
+        {"universe": "music", "kind": "track", "title": "Ember Letter", "creators": ["Mira Holt"], "durationMs": 197000},
+        {"universe": "music", "kind": "track", "title": "Fable Letter", "creators": ["Ana Ferreira"], "durationMs": 198000},
+        {"universe": "music", "kind": "track", "title": "Fjord Letter", "creators": ["Olof Lind"], "durationMs": 199000}
+      ]
+    },
+    {
+      "name": "list of films",
+      "title": "À revoir",
+      "link": "https://vehicoule.github.io/#1bU49C8IwFPwr4RaXDK1UMZkdBD8W3aSDH08bWhtJ04KEgP_NP-ZrC07ecrzj7t0FeGh83sJRZ42DBEEfA1pWO75K5htz7zoUJDbmXvjCtg2JNdGT3KQRe1uz48I5bI07iZWtPHKJCnqeTROGxAs6VWohYaADzON65ofeJyPSvmHU1E-KUf7fsTM1iaW1rsFQMsuGRMzjFw",
+      "items": [
+        {"universe": "video", "kind": "film", "title": "The Lighthouse Keeper's Son", "creators": ["Mira Holt"], "durationMs": 6420000, "year": 1998, "codes": {"imdb": "tt00000001", "tmdb": "900000001"}},
+        {"universe": "video", "kind": "film", "title": "Nine Doors", "durationMs": 5400000}
+      ]
+    }
+  ]
+}

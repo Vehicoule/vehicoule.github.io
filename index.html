@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Vehicoule</title>
+    <meta name="description" content="Opens what was shared from Vehicoule." />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="page.js"></script>
+  </head>
+  <body>
+    <main>
+      <p id="kind">Vehicoule</p>
+      <h1 id="title" dir="auto">Vehicoule</h1>
+      <p id="details"></p>
+      <p id="hint"></p>
+      <noscript><p>This page needs JavaScript to read the link. Nothing is sent anywhere.</p></noscript>
+      <a id="open" hidden>Open in Vehicoule</a>
+      <p id="missing" hidden></p>
+      <ol id="items" role="list" hidden></ol>
+    </main>
+    <footer>
+      <p id="privacy"></p>
+      <a id="about" href="https://github.com/Vehicoule/vehicoule">What is Vehicoule?</a>
+    </footer>
+  </body>
+</html>
