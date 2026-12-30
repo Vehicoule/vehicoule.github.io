@@ -8,20 +8,23 @@
     />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no" />
     <meta name="color-scheme" content="light dark" />
     <title>Vehicoule</title>
-    <meta name="description" content="Opens what was shared from Vehicoule." />
+    <meta name="description" content="Open a link shared with Vehicoule." />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="style.css" />
     <script type="module" src="page.js"></script>
   </head>
   <body>
     <main>
-      <p id="kind">Vehicoule</p>
-      <h1 id="title" dir="auto">Vehicoule</h1>
+      <p id="kind"></p>
+      <h1 id="title" dir="auto" tabindex="-1">Vehicoule</h1>
       <p id="details"></p>
-      <p id="hint"></p>
-      <noscript><p>This page needs JavaScript to read the link. Nothing is sent anywhere.</p></noscript>
+      <!-- Seen only when the script cannot run: it replaces this at once. -->
+      <p id="hint" class="late">
+        This browser cannot show this link. <span lang="fr">Ce navigateur ne peut pas afficher ce lien.</span>
+      </p>
       <a id="open" hidden>Open in Vehicoule</a>
       <p id="missing" hidden></p>
       <ol id="items" role="list" hidden></ol>

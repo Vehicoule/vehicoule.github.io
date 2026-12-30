@@ -31,7 +31,7 @@ body {
   margin-inline: auto;
   padding: clamp(2rem, 10vh, 6rem) 1.5rem 2rem;
   display: grid;
-  grid-template-rows: 1fr auto;
+  grid-template: 1fr auto / minmax(0, 1fr);
   gap: 3rem;
   background: var(--page);
   color: var(--ink);
@@ -41,6 +41,7 @@ body {
 
 main {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: 0.75rem;
 }
@@ -57,6 +58,25 @@ h1 {
   font-size: clamp(2rem, 9vw, 3.5rem);
   line-height: 1.1;
   text-wrap: balance;
+}
+
+h1,
+li {
+  overflow: hidden;
+}
+
+h1:focus {
+  outline: none;
+}
+
+.late {
+  animation: appear 0s 1s backwards;
+}
+
+@keyframes appear {
+  from {
+    visibility: hidden;
+  }
 }
 
 #open {
@@ -91,6 +111,7 @@ ol {
 li {
   padding: 0.75rem 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   border-top: 1px solid var(--line);
 }
 

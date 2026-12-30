@@ -1,4 +1,4 @@
-import { decode, readHash } from './link.js'
+import { canDecode, decode, readHash } from './link.js'
 
 const french = navigator.languages.find((it) => /^(fr|en)\b/i.test(it))?.toLowerCase().startsWith('fr')
 const language = french ? 'fr' : 'en'
@@ -7,7 +7,7 @@ const words = {
   en: {
     shared: 'Someone shared this with you',
     open: 'Open in Vehicoule',
-    missing: 'Nothing happens? Vehicoule is not installed on this device.',
+    missing: 'Nothing happens? Open this page in your browser, or check that Vehicoule is installed.',
     about: 'What is Vehicoule?',
     privacy: 'What you see is inside the link itself. This site does not receive it.',
     empty: 'No link here',
@@ -15,7 +15,8 @@ const words = {
     damaged: 'This link is damaged',
     damagedHint: 'It may have been cut when it was copied. Ask for it again.',
     newer: 'This page cannot show this link',
-    newerHint: 'It was made by a newer version, or this browser is too old. The app may still open it.',
+    newerHint: 'It was made by a newer version. The app may still open it.',
+    oldHint: 'This browser is too old. The app may still open it.',
     list: 'List',
     count: { one: '# title', other: '# titles' },
     tracks: { one: '# track', other: '# tracks' },
@@ -39,7 +40,7 @@ const words = {
   fr: {
     shared: 'On a partagé ceci avec toi',
     open: 'Ouvrir dans Vehicoule',
-    missing: 'Rien ne se passe ? Vehicoule n’est pas installé sur cet appareil.',
+    missing: 'Rien ne se passe ? Ouvre cette page dans ton navigateur, ou vérifie que Vehicoule est installé.',
     about: 'C’est quoi, Vehicoule ?',
     privacy: 'Ce que tu vois est dans le lien lui-même. Ce site ne le reçoit pas.',
     empty: 'Aucun lien ici',
@@ -47,7 +48,8 @@ const words = {
     damaged: 'Ce lien est abîmé',
     damagedHint: 'Il a peut-être été coupé en le copiant. Demande-le à nouveau.',
     newer: 'Cette page ne peut pas afficher ce lien',
-    newerHint: 'Il vient d’une version plus récente, ou ce navigateur est trop ancien. L’app peut quand même l’ouvrir.',
+    newerHint: 'Il vient d’une version plus récente. L’app peut quand même l’ouvrir.',
+    oldHint: 'Ce navigateur est trop ancien. L’app peut quand même l’ouvrir.',
     list: 'Liste',
     count: { one: '# titre', other: '# titres' },
     tracks: { one: '# morceau', other: '# morceaux' },
@@ -103,12 +105,14 @@ function holds(item) {
 
 // Names of any script stand next to each other: each one keeps its own direction.
 function line(parts) {
-  const nodes = parts.filter(Boolean).flatMap((part, index) => {
-    const name = document.createElement('bdi')
-    name.textContent = part
-    return index ? [' · ', name] : [name]
-  })
-  return nodes
+  return parts.filter((it) => it?.length).flatMap((part, at) => [
+    at ? ' · ' : '',
+    ...[part].flat().flatMap((text, index) => {
+      const name = document.createElement('bdi')
+      name.textContent = text
+      return index ? [', ', name] : [name]
+    }),
+  ])
 }
 
 function row(item) {
@@ -119,7 +123,7 @@ function row(item) {
   title.textContent = item.title
   const details = document.createElement('span')
   details.className = 'details'
-  details.append(...line([item.creators.join(', '), item.durationMs && duration(item.durationMs)]))
+  details.append(...line([item.creators, item.durationMs && duration(item.durationMs)]))
   li.append(title, details)
   return li
 }
@@ -129,12 +133,12 @@ function show({ kind, title, details = [], hint = '', items = [], code = null })
   element('title').textContent = title
   element('details').replaceChildren(...line(details))
   element('hint').textContent = hint
+  element('hint').className = ''
   element('items').replaceChildren(...items.map(row))
   element('items').hidden = items.length === 0
   element('open').hidden = !code
   element('missing').hidden = !code
   if (code) element('open').href = `vehicoule://open#${code}`
-  document.title = code && !hint ? `${title} · Vehicoule` : 'Vehicoule'
 }
 
 async function update() {
@@ -148,8 +152,8 @@ async function update() {
 async function describe(hash, code) {
   if (hash.length < 2) return { kind: 'Vehicoule', title: words.empty, hint: words.emptyHint }
   if (!code) return { kind: 'Vehicoule', title: words.damaged, hint: words.damagedHint }
-  if (code[0] !== '1' || !('DecompressionStream' in window))
-    return { kind: words.shared, title: words.newer, hint: words.newerHint, code }
+  if (code[0] !== '1') return { kind: 'Vehicoule', title: words.newer, hint: words.newerHint, code }
+  if (!canDecode()) return { kind: 'Vehicoule', title: words.newer, hint: words.oldHint, code }
   try {
     const { title, isList, items } = await decode(code)
     if (isList)
@@ -166,7 +170,7 @@ async function describe(hash, code) {
       title: item.title,
       details: [
         kindOf(item),
-        item.creators.join(', '),
+        item.creators,
         item.parent,
         item.year && String(item.year),
         item.durationMs && duration(item.durationMs),
@@ -181,5 +185,10 @@ async function describe(hash, code) {
 
 document.documentElement.lang = language
 for (const id of ['open', 'missing', 'about', 'privacy']) element(id).textContent = words[id]
-addEventListener('hashchange', update)
+addEventListener('hashchange', async () => {
+  // Never the button of the link before. The title takes the focus, so that a reader says it.
+  element('open').hidden = true
+  await update()
+  element('title').focus()
+})
 update()

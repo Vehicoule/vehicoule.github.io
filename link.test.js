@@ -24,12 +24,13 @@ test('only our own alphabet reaches the button', () => {
 
 test('damaged links are refused', async () => {
   const good = pack({ u: 'm', k: 't', t: 'Low Water' })
-  const bad = [good.slice(0, -4), '1a', '1abcdefgh', pack('null'), pack('3'), pack('[]'), pack('{'), pack({}), pack({ u: 'm', k: 't' })]
+  const bad = [good.slice(0, -4), '1a', '1abcdefgh', pack('null'), pack('3'), pack('[]'), pack('{'), pack({}), pack({ u: 'm', k: 't' }), pack({ u: 'm', k: 't', t: 'x', e: 'no' }), pack({ u: ['m'], k: ['t'], t: 'x' }), pack({ u: 'm', k: 't', t: '\u200B \u2060' })]
   for (const code of bad) await assert.rejects(decode(code), code)
 })
 
-test('a small link that inflates to a lot is refused', async () => {
-  await assert.rejects(decode(pack(`{"u":"m","k":"t","t":"${'a'.repeat(50_000_000)}"}`)), /too large/)
+test('a small link that inflates to a lot, or a long one, is refused', async () => {
+  await assert.rejects(decode(pack(`{"u":"m","k":"t","t":"${'a'.repeat(2_000_000)}"}`)), /too large/)
+  await assert.rejects(decode('1' + 'A'.repeat(5000)), /too long/)
 })
 
 test('strange values are dropped, not shown', async () => {
@@ -45,5 +46,12 @@ test('strange values are dropped, not shown', async () => {
   assert.deepEqual(items.map(known), [
     { universe: 'music', kind: 'track', title: 'Kept gnp', creators: ['Ana'] },
   ])
-  assert.equal((await decode(pack({ e: Array(1500).fill(e[0]) }))).items.length, 1000)
+  const many = (count) => decode(pack({ e: Array(count).fill({ u: 'm', k: 't', t: 'a' }) }))
+  assert.equal((await many(1000)).items.length, 1000)
+  await assert.rejects(many(1001))
+})
+
+test('absurd numbers and long texts are cut', async () => {
+  const [item] = (await decode(pack({ u: 'm', k: 'a', t: '🌊'.repeat(300), y: 2 ** 50, l: 2 ** 50, x: 2 ** 50 }))).items
+  assert.deepEqual(known(item), { universe: 'music', kind: 'album', title: '🌊'.repeat(200) + '…' })
 })
